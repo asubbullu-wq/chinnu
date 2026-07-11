@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation:bg 10s infinite alternate;
+    overflow:hidden;
+}
+
+@keyframes bg{
+    0%{background-position:left;}
+    100%{background-position:right;}
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,.95);
+    padding:40px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+    animation:zoom 1s;
+}
+
+@keyframes zoom{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+h1{
+    font-size:45px;
+    color:#ff4081;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:28px;
+    color:#ff9800;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    color:#555;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+button{
+    padding:18px 40px;
+    font-size:20px;
+    font-weight:600;
+    color:#fff;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:linear-gradient(45deg,#ff4081,#ff9800);
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px #ff4081;
+}
+
+.balloon{
+    position:absolute;
+    bottom:-120px;
+    font-size:50px;
+    animation:float 10s linear infinite;
+}
+
+.balloon:nth-child(1){
+    left:10%;
+    animation-delay:0s;
+}
+
+.balloon:nth-child(2){
+    left:30%;
+    animation-delay:2s;
+}
+
+.balloon:nth-child(3){
+    left:50%;
+    animation-delay:4s;
+}
+
+.balloon:nth-child(4){
+    left:70%;
+    animation-delay:1s;
+}
+
+.balloon:nth-child(5){
+    left:90%;
+    animation-delay:3s;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    100%{
+        transform:translateY(-120vh);
+    }
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+.container{
+    width:95%;
+    padding:25px;
+}
+
+h1{
+    font-size:32px;
+}
+
+h2{
+    font-size:22px;
+}
+
+p{
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    font-size:18px;
+    padding:15px;
+}
+
+.balloon{
+    font-size:35px;
+}
+
+}
